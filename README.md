@@ -1,5 +1,3 @@
-# courseid 
-
 # SQL Courses Table
 
 This project demonstrates basic SQL operations using a `Courses` table.
